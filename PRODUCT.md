@@ -10,7 +10,7 @@
 
 技能会读取简历中的姓名、职位、简介、技能、经历、项目、教育、联系方式和链接，并区分原文事实与推断内容，不擅自编造简历信息。
 
-网页默认遵循 `references/design-system.md`：编辑型个人主页、暖白画布、黑灰文字、克制青绿色强调色、清晰简历层级、适度边框和移动端优先布局。Markdown 详情页遵循 GitHub 风格，代码块支持深色高对比和窄屏横向滚动。
+网页必须遵循 `references/design-system.md` 中的可执行页面蓝图：固定导航、深色个人 Hero、三列能力概览、最新三篇笔记、关于页双栏结构、笔记库分类与渐进加载、笔记详情返回和滚动恢复，以及 320ms 页面进入动画。不是只参考“简洁高级”的抽象风格。Markdown 详情页遵循 GitHub 风格，代码块支持深色高对比和窄屏横向滚动。
 
 ## 引入
 
@@ -47,4 +47,3 @@ cd packages/frontend
 通用项目需要配置 `CLOUDBASE_ENV_ID`、`BUILD_COMMAND`、`DIST_DIR` 和 `SPA_ROUTES`，不要提交 CloudBase 密钥。
 
 更多细节见 `references/cloudbase.md` 和 `references/portable-usage.md`。
-

@@ -23,9 +23,10 @@ Use this skill for the complete workflow: resume analysis, content mapping, fron
 
 3. **Reuse the current product and visual system**
    - Map the fact map into existing data/config and page components first. Keep the project's existing routing, markdown model, typography direction, color tokens, and interaction patterns.
-   - When the target project is new or its style is unclear, load `references/design-system.md` and implement that design direction: quiet editorial portfolio, warm white canvas, black/gray typography, restrained teal accent, compact borders, open sections, clear hierarchy, and no decorative marketing excess.
+   - Always load `references/design-system.md` when generating a site. It is the executable contract for the reference project's route structure, section order, shell geometry, colors, typography, responsive rules, scroll behavior, and animation timings. Do not reduce it to a generic “minimal portfolio” description.
    - Refine layout only where the new content causes overflow or hierarchy problems. Maintain a restrained, high-quality portfolio presentation: clear hierarchy, readable line length, stable cards, responsive mobile layout, and complete content.
    - Check all user-facing states: loading, empty, error, long text, mobile navigation, post/detail routes, and external links.
+   - Before local preview, run the design-system acceptance checklist and fix structural or motion mismatches before asking the user to review.
 
 4. **Generate a local preview before deployment**
    - Finish the page implementation and production build before touching CloudBase.
