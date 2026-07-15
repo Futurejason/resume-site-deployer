@@ -1,0 +1,8 @@
+interface:
+  display_name: "Resume Site Deployer"
+  short_description: "从简历分析到网站生成与 CloudBase 部署"
+  brand_color: "#0F766E"
+  default_prompt: "Use $resume-site-deployer to turn this resume into a portfolio site matching the current project's design system and deploy it to CloudBase."
+
+policy:
+  allow_implicit_invocation: true
